@@ -4,7 +4,6 @@
 - Screen-reader accessibility
 - Right to Left (RTL)
 - Zoom & slide
-- Threshold
 - Back to back transitions can result in unfinished transitions
 - Unit tests for all components https://github.com/IBM/carbon-charts/issues/66
 
@@ -13,3 +12,4 @@
 - Issue #68 https://github.com/IBM/carbon-charts/issues/68
 - resizeChart() issues https://github.com/IBM/carbon-charts/issues/62
 - Tooltips for Stacked Bar & Line show onClick #89 https://github.com/IBM/carbon-charts/issues/89
+- Thresholds
