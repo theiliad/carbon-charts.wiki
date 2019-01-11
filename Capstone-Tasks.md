@@ -1,6 +1,6 @@
 - Bubble Chart
 - Area Chart (individual & stacked)
-- Combo Chart
+- Combo Chart (Almost finished by John Peng, **although there is a serious bug we need to fix**)
 - Screen-reader accessibility
 - Right to Left (RTL)
 - Zoom & slide
