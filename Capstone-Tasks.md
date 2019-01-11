@@ -6,7 +6,7 @@
 - Zoom & slide
 - Threshold
 - Back to back transitions can result in unfinished transitions
-- Unit testing
+- Unit tests for all components https://github.com/IBM/carbon-charts/issues/66
 
 **Finished Tasks:**
 - Issue #71 https://github.com/IBM/carbon-charts/issues/71
