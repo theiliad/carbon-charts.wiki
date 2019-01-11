@@ -1,0 +1,14 @@
+- Bubble Chart
+- Area Chart (individual & stacked)
+- Combo Chart
+- Screen-reader accessibility
+- Right to Left (RTL)
+- Zoom & slide
+- Threshold
+- Back to back transitions can result in unfinished transitions
+
+**Finished Tasks:**
+- Issue #71 https://github.com/IBM/carbon-charts/issues/71
+- Issue #68 https://github.com/IBM/carbon-charts/issues/68
+- resizeChart() issues https://github.com/IBM/carbon-charts/issues/62
+- Tooltips for Stacked Bar & Line show onClick #89 https://github.com/IBM/carbon-charts/issues/89
