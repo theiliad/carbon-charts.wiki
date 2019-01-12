@@ -6,7 +6,7 @@
 - Area Chart (individual & stacked)
 
 **Justin:**
-- Screen-reader accessibility
+- Screen-reader accessibility https://github.com/carbon-design-system/carbon-charts/issues/65
 - Zoom & slide
 
 **Thomas:**
