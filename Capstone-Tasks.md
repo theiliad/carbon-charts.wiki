@@ -16,6 +16,10 @@
 **Richard Zheng:**
 - Positioning not proper of the tooltip and legend list https://github.com/IBM/carbon-charts/issues/125
 
+**Eliad Moosavi:**
+- Date/Time & Continuous scales https://github.com/carbon-design-system/carbon-charts/issues/113
+- Testing foundation
+
 **Finished Tasks:**
 - Issue #71 https://github.com/IBM/carbon-charts/issues/71
 - Issue #68 https://github.com/IBM/carbon-charts/issues/68
