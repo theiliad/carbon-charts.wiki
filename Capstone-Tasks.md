@@ -13,6 +13,9 @@
 - Unit tests for all components https://github.com/IBM/carbon-charts/issues/66
 - Bubble Chart
 
+**Richard Zheng:**
+- Positioning not proper of the tooltip and legend list https://github.com/IBM/carbon-charts/issues/125
+
 **Finished Tasks:**
 - Issue #71 https://github.com/IBM/carbon-charts/issues/71
 - Issue #68 https://github.com/IBM/carbon-charts/issues/68
