@@ -1,9 +1,9 @@
-- Bubble Chart
-- Area Chart (individual & stacked)
 - Combo Chart (Almost finished by John Peng, **although there is a serious bug we need to fix**)
-- Right to Left (RTL)
+
 **Darsi:**
 - Back to back transitions can result in unfinished transitions
+- Right to Left (RTL)
+- Area Chart (individual & stacked)
 
 **Justin:**
 - Screen-reader accessibility
@@ -11,6 +11,7 @@
 
 **Thomas:**
 - Unit tests for all components https://github.com/IBM/carbon-charts/issues/66
+- Bubble Chart
 
 **Finished Tasks:**
 - Issue #71 https://github.com/IBM/carbon-charts/issues/71
