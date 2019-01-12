@@ -1,11 +1,15 @@
 - Bubble Chart
 - Area Chart (individual & stacked)
 - Combo Chart (Almost finished by John Peng, **although there is a serious bug we need to fix**)
-- Screen-reader accessibility
 - Right to Left (RTL)
-- Zoom & slide
-- Back to back transitions can result in unfinished transitions
 - Unit tests for all components https://github.com/IBM/carbon-charts/issues/66
+
+**Darsi:**
+- Back to back transitions can result in unfinished transitions
+
+**Justin:**
+- Screen-reader accessibility
+- Zoom & slide
 
 **Finished Tasks:**
 - Issue #71 https://github.com/IBM/carbon-charts/issues/71
