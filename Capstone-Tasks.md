@@ -21,6 +21,6 @@
 
 **Thomas:**
 - Unit tests for all components https://github.com/IBM/carbon-charts/issues/66
-- Bubble Chart
+- Bubble Chart / Scatter Chart
 
 **Richard Zheng:**
