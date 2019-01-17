@@ -9,13 +9,7 @@
 - Screen-reader accessibility https://github.com/carbon-design-system/carbon-charts/issues/65
 - Zoom & slide
 
-**Thomas:**
-- Unit tests for all components https://github.com/IBM/carbon-charts/issues/66
-- Bubble Chart
-
-**Richard Zheng:**
-
-**Eliad Moosavi:**
+**Eliad:**
 - Date/Time & Continuous scales https://github.com/carbon-design-system/carbon-charts/issues/113
 - Testing foundation
 - ~~Positioning not proper of the tooltip and legend list https://github.com/IBM/carbon-charts/issues/125~~
@@ -24,3 +18,9 @@
 - ~~resizeChart() issues https://github.com/IBM/carbon-charts/issues/62~~
 - ~~Tooltips for Stacked Bar & Line show onClick #89 https://github.com/IBM/carbon-charts/issues/89~~
 - ~~Thresholds~~
+
+**Thomas:**
+- Unit tests for all components https://github.com/IBM/carbon-charts/issues/66
+- Bubble Chart
+
+**Richard Zheng:**
